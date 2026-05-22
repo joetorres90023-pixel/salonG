@@ -1,0 +1,98 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+
+    background-image:
+        linear-gradient(
+            rgba(0,0,0,0.6),
+            rgba(0,0,0,0.6)
+        ),
+        url("backG.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: white;
+}
+
+html{
+    background-color: #111111;
+}
+
+.header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background-color: rgba(0, 0, 0, 0.7);
+
+    padding: 10px 30px;
+}
+
+
+.icon img{
+    width: 120px;
+    height: auto;
+}
+
+
+.titlee h1{
+    color: gold;
+    font-size: 32px;
+}
+
+.option h2{
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.option h2:hover{
+    color: gold;
+}
+
+.bod{
+    margin-top: 400px;
+    text-align: center;
+    padding-top: 100px;
+    padding-bottom: 100px;
+    height: 400px;
+}
+
+.schedule{
+    background-color: rgba(0,0,0,0.6);
+
+    display: inline-block;
+
+    padding: 20px 40px;
+
+    border-radius: 15px;
+}
+
+
+.schedule h2{
+    color: gold;
+}
+
+
+.inform{
+    text-align: center;
+
+    background-color: rgba(0,0,0,0.7);
+
+    padding: 30px;
+}
+
+h1{
+    color: gold;
+}
+
+h2{
+    color: white;
+}
+
+h3{
+    color: lightgray;
+}
+
